@@ -68,7 +68,7 @@ body {
         @apply fixed z-50 w-full;
 
         div {
-            @apply flex md:flex-row flex-col md:justify-between items-center gap-5 py-5 lg:px-0 px-5 container mx-auto;
+            @apply flex md:flex-row flex-col md:justify-between items-center gap-5 py-5 px-12 container mx-auto;
         }
 
         p {
@@ -92,7 +92,7 @@ body {
         @apply relative z-10 min-h-dvh w-full border border-transparent;
 
         h1 {
-            @apply md:mt-32 mt-40 text-8xl md:text-[20vw] leading-none text-center font-modern-negra;
+            @apply md:mt-32 mt-40 mb-8 md:mb-0 text-8xl md:text-[20vw] leading-none text-center font-modern-negra;
         }
 
         .left-leaf {
@@ -104,10 +104,10 @@ body {
         }
 
         .body {
-            @apply container mx-auto absolute left-1/2 -translate-x-1/2 lg:bottom-20 top-auto md:top-[30vh] flex justify-between items-end px-5;
+            @apply container mx-auto absolute left-1/2 -translate-x-1/2 md:bottom-10 top-auto md:top-[30vh] flex justify-between items-end px-10 2xl:px-20;
 
             .content {
-                @apply flex lg:flex-row flex-col w-full gap-10 justify-between items-center lg:items-end mx-auto;
+                @apply flex md:flex-row flex-col w-full gap-10 justify-between items-center lg:items-end mx-auto;
 
                 p:nth-of-type(2) {
                     @apply font-modern-negra text-6xl text-yellow max-w-xl;
@@ -118,14 +118,14 @@ body {
                 }
 
                 .view-cocktails {
-                    @apply space-y-5 text-lg lg:max-w-2xs md:max-w-xs w-full;
+                    @apply space-y-5 text-lg max-w-xs w-full;
 
                     p {
-                        @apply text-left;
+                        @apply text-left md:leading-8 lg:leading-10;
                     }
 
                     a {
-                        @apply font-semibold opacity-80 2xl:text-start text-center hover:text-yellow;
+                        @apply inline-block px-4 py-2 border-2 border-yellow-500 text-yellow-500 font-semibold rounded-md transition-all duration-300 hover:bg-yellow-500 hover:text-black text-center;
                     }
                 }
             }
@@ -133,11 +133,11 @@ body {
     }
 
     video {
-        @apply w-full md:h-[80%] h-1/2 absolute bottom-0 left-0 md:object-contain object-bottom object-cover;
+        @apply w-full md:h-[80%] absolute bottom-0 left-0 md:object-contain object-bottom object-cover;
     }
 
     #cocktails {
-        @apply relative min-h-dvh w-full overflow-hidden;
+        @apply relative min-h-dvh w-full overflow-hidden px-10 2xl:px-20;
 
         #c-left-leaf {
             @apply absolute left-0 md:bottom-0 md:top-auto -top-20 md:w-fit w-1/3;
@@ -159,7 +159,7 @@ body {
             }
 
             h2 {
-                @apply text-xl font-medium;
+                @apply text-xl font-medium text-yellow-500;
             }
 
             ul {
@@ -173,11 +173,11 @@ body {
                     }
 
                     p {
-                        @apply text-sm;
+                        @apply text-base 2xl:text-xl;
                     }
 
                     span {
-                        @apply text-xl font-medium;
+                        @apply text-xl font-medium text-yellow;
                     }
                 }
             }
@@ -185,7 +185,7 @@ body {
     }
 
     #about {
-        @apply min-h-screen py-28 2xl:px-0 px-5 container mx-auto;
+        @apply min-h-screen py-20 px-10 2xl:px-20 container mx-auto;
 
         .content {
             @apply grid grid-cols-1 lg:grid-cols-12 gap-5;
@@ -198,7 +198,7 @@ body {
                 @apply md:col-span-4 space-y-5 flex flex-col justify-between;
 
                 p {
-                    @apply text-lg;
+                    @apply text-lg leading-8;
                 }
 
                 div {
@@ -216,7 +216,7 @@ body {
         }
 
         .top-grid {
-            @apply grid grid-cols-1 xl:grid-cols-12 gap-5 mb-5 md:px-0 px-5;
+            @apply grid grid-cols-1 md:grid-cols-12 gap-2 mb-2 md:px-0 px-5;
 
             > div {
                 @apply rounded-3xl overflow-hidden h-72 relative;
@@ -228,7 +228,7 @@ body {
         }
 
         .bottom-grid {
-            @apply grid grid-cols-1 md:grid-cols-12 gap-5 md:px-0 px-5;
+            @apply grid grid-cols-1 md:grid-cols-12 gap-2 md:px-0 px-5;
 
             > div {
                 @apply rounded-3xl overflow-hidden h-72 relative;
@@ -241,41 +241,66 @@ body {
     }
 
     #art {
-        @apply flex-center flex-col min-h-dvh p-5 mt-20 relative radial-gradient;
+        /* Added overflow-hidden to contain the massive scale animation and z-index contexts */
+        @apply flex flex-col items-center justify-center min-h-dvh p-5 md:py-20 relative radial-gradient overflow-hidden;
 
-        h2 {
-            @apply relative md:text-[20vw] text-8xl text-nowrap leading-none font-modern-negra text-center text-[#505050] mb-8;
+        /* The massive background text */
+        h2.will-fade { 
+            @apply relative md:text-[18vw] text-7xl text-nowrap leading-none font-modern-negra text-center text-white/10 uppercase tracking-tighter mb-0 z-0 select-none drop-shadow-xl;
         }
 
         .content {
-            @apply flex md:flex-row flex-col justify-between md:mb-16 md:mt-0 mt-40 gap-10;
+            /* Pulled up slightly with mt-[-5vh] to overlap the giant text elegantly */
+            @apply flex md:flex-row flex-col justify-between items-center w-full max-w-7xl mx-auto md:mt-[-5vh] mt-10 gap-10 z-10;
+        }
+
+        /* Upgraded lists with Glassmorphism */
+        ul {
+            @apply space-y-5 z-10 backdrop-blur-md bg-white/5 p-6 md:p-8 rounded-3xl border border-white/10 shadow-2xl;
+
+            li {
+                @apply text-gray-300 font-light tracking-wide text-base md:text-lg transition-colors hover:text-yellow-500;
+
+                img {
+                    @apply w-6 h-6 opacity-80;
+                }
+            }
         }
 
         .cocktail-img {
-            @apply md:w-[60vw] w-full h-[50vh] md:h-[70vh] rounded-4xl overflow-hidden absolute top-0 md:top-1/2 md:-translate-y-1/2 left-1/2 -translate-x-1/2;
+            /* Centered absolutely, but styled with a softer border-radius and shadow */
+            @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 md:w-[45vw] w-[90%] h-[55vh] md:h-[65vh] rounded-[3rem] overflow-hidden shadow-2xl z-0 will-change-transform;
+
+            img {
+                @apply w-full h-full object-cover;
+            }
         }
 
         .masked-container {
+            @apply relative z-20 w-full flex flex-col items-center justify-center mt-auto md:mt-24;
+
+            /* The secondary title */
             h2 {
-                @apply text-4xl md:text-5xl font-modern-negra text-center mb-10 text-white mt-32;
+                @apply text-3xl md:text-5xl font-modern-negra text-center mb-10 text-yellow-500 tracking-wide drop-shadow-lg;
             }
 
-            div {
-                @apply opacity-0 md:px-0 px-5 space-y-5 absolute md:bottom-5 bottom-52 left-1/2 -translate-x-1/2;
+            #masked-content {
+                /* Centered directly in the viewport for the final reveal */
+                @apply opacity-0 flex flex-col items-center justify-center space-y-4 px-8 py-10 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] max-w-2xl bg-black/60 backdrop-blur-lg rounded-[2rem] border border-white/15 shadow-2xl;
 
                 h3 {
-                    @apply md:text-5xl text-2xl text-center font-serif md:w-full w-80 text-white;
+                    @apply md:text-5xl text-3xl text-center font-serif text-white font-medium leading-tight;
                 }
 
                 p {
-                    @apply text-lg text-center;
+                    @apply text-gray-300 text-lg text-center font-light;
                 }
             }
         }
     }
 
     #menu {
-        @apply relative w-full md:mt-40 mt-0 2xl:px-0 px-5 py-20 radial-gradient;
+        @apply relative w-full md:mt-40 mt-0 px-10 2xl:px-20 pt-16 radial-gradient;
 
         #m-left-leaf {
             @apply object-contain absolute -bottom-20 left-0 md:w-fit w-1/3;
@@ -286,7 +311,7 @@ body {
         }
 
         .cocktail-tabs {
-            @apply grid md:grid-cols-4 grid-cols-2 md:gap-20 gap-10 sm:mb-32 mb-20 relative z-10 md:max-w-6xl md:mx-auto;
+            @apply bg-transparent grid md:grid-cols-4 grid-cols-2 md:gap-20 gap-10 sm:mb-32 mb-20 relative z-10 md:max-w-6xl md:mx-auto;
 
             button {
                 @apply md:text-3xl text-xl pb-2 cursor-pointer hover:text-yellow hover:border-yellow border-b-1 transition-colors font-modern-negra;
@@ -318,10 +343,10 @@ body {
         }
 
         .recipe {
-            @apply flex max-md:flex-col gap-10 md:items-center justify-between w-full lg:absolute bottom-0;
+            @apply flex max-md:flex-col gap-10 md:items-center justify-between w-full md:mt-16;
 
             .info {
-                @apply space-y-4 lg:translate-y-20;
+                @apply space-y-4;
 
                 #title {
                     @apply font-modern-negra md:text-6xl text-3xl text-yellow max-w-40;
@@ -343,7 +368,7 @@ body {
     }
 
     #contact {
-        @apply relative md:mt-20 mt-0 px-4 text-center w-full overflow-hidden radial-gradient;
+        @apply relative md:mt-20 mt-16 px-4 text-center w-full overflow-hidden radial-gradient;
 
         #f-left-leaf {
             @apply absolute bottom-0 left-0 pointer-events-none lg:w-fit w-1/3;
@@ -354,7 +379,7 @@ body {
         }
 
         .content {
-            @apply container mx-auto lg:py-14 2xl:py-32 py-16 flex flex-col justify-between gap-10 min-h-dvh;
+            @apply container mx-auto lg:py-14 2xl:py-32 py-16 flex flex-col justify-between gap-10;
 
             h2 {
                 @apply lg:text-6xl 2xl:text-8xl text-5xl font-modern-negra md:translate-y-0 translate-y-5;
