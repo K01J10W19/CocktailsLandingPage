@@ -1,5 +1,11 @@
 # 🍸 Sip-Worthy: Premium Cocktail Landing Page
 
+![Status](https://img.shields.io/badge/Status-Production%20Ready-success?style=for-the-badge)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-%2388CE02.svg?style=for-the-badge&logo=greensock&logoColor=white)
+
 A high-end, cinematic landing page designed for a premium cocktail brand or craft bar. This project focuses on delivering an immersive user experience through buttery-smooth scroll animations, glassmorphic UI elements, and a sleek, dark-themed aesthetic. 
 
 ---
