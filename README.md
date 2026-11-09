@@ -1,133 +1,90 @@
-<div align="center">
-  <br />
-    <a href="https://www.youtube.com/watch?v=AW1yfBKRMKc" target="_blank">
-      <img src="public/readme/hero.png" alt="Project Banner">
-    </a>
-  <br />
+# 🍸 Sip-Worthy: Premium Cocktail Landing Page
 
-   <div>
-    <img src="https://img.shields.io/badge/-React-blue?style=for-the-badge&logo=react&logoColor=white" />
-    <img src="https://img.shields.io/badge/-GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  </div>
+![Status](https://img.shields.io/badge/Status-Production%20Ready-success?style=for-the-badge)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-%2388CE02.svg?style=for-the-badge&logo=greensock&logoColor=white)
 
-  <h3 align="center">Stunning GSAP Cocktail Website</h3>
+A high-end, cinematic landing page designed for a premium cocktail brand or craft bar. This project focuses on delivering an immersive user experience through buttery-smooth scroll animations, glassmorphic UI elements, and a sleek, dark-themed aesthetic. 
 
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
-    </div>
-</div>
+---
 
-## 📋 <a name="table">Table of Contents</a>
+## 🚀 Features
 
-1. 🤖 [Introduction](#introduction)
-2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
-4. 🤸 [Quick Start](#quick-start)
-5. 🔗 [Assets](#links)
-6. 🚀 [More](#more)
+* **Cinematic Scroll Animations:** Utilizes GSAP ScrollTrigger to pin sections, scale images, and fade in elements sequentially as the user scrolls.
+  
+* **Interactive Drink Carousel:** A custom-built slider allowing users to navigate through the cocktail menu seamlessly
+  
+* **Premium Aesthetic UI:** Implements modern web design trends including glassmorphism (frosted glass effects), custom typography, and high-contrast color palettes (Dark/Yellow).
+  
+* **Flawless Responsiveness:** Layouts and animations adapt perfectly from ultra-wide desktop monitors down to mobile devices.
 
-## 🚨 Tutorial
+---
 
-This repository contains the code corresponding to an in-depth tutorial available on our YouTube channel, <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a>.
+## 🛠️ Tech Stack
 
-If you prefer visual learning, this is the perfect resource for you. Follow our tutorial to learn how to build projects like these step-by-step in a beginner-friendly manner!
+* **Frontend Framework:** React.js
+  
+* **Styling:** Tailwind CSS v4
+  
+* **Animation Engine:** GSAP (GreenSock Animation Platform) + `@gsap/react`
+  
+* **Responsive Utilities:** `react-responsive` (for JS-level breakpoints)
+  
+* **Build Tool:** Vite 
 
-<a href="https://www.youtube.com/watch?v=AW1yfBKRMKc" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a>
+---
 
-## <a name="introduction">🤖 Introduction</a>
+## 🧠 Engineering Highlights
 
-Build and deploy a stunning GSAP-powered cocktail website using React and Tailwind CSS—a modern, scroll-driven experience packed with advanced animations. Bring your design to life with dynamic SplitText reveals, smooth parallax scrolling, and scroll-triggered effects using GSAP’s ScrollTrigger. Lock sections in place with pinned animations, sync video playback to scroll position for cinematic storytelling, and enhance visual impact with scroll-based image masking. Create a custom animated carousel, craft seamless timeline animations across sections, and ensure a fully responsive UI that adapts beautifully across all screen sizes.
+* **Dynamic GSAP Calculations:** Unlike basic CSS animations, this project dynamically adjusts animation start and end points based on the user's device. Using JS media queries, the GSAP timelines calculate exact scroll depths to prevent layout shifts on mobile browsers.
+  
+* **Clean Tailwind Architecture:** Complex visual styles (like frosted glass navigation tabs and multi-layered gradient backgrounds) are abstracted into CSS files using Tailwind's `@apply` directive. This keeps the React component files clean, readable, and highly maintainable.
+  
+* **Smart Component Rendering:** The UI is largely data-driven, utilizing `constants` files to map over feature lists and cocktail data, adhering to DRY (Don't Repeat Yourself) principles.
 
+---
 
-If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
+## 📁 Folder Structure
 
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
-
-## <a name="tech-stack">⚙️ Tech Stack</a>
-
-
-- **[GSAP](https://gsap.com/)** is a powerful JavaScript animation library used in this project to create dynamic, scroll-driven visuals. Features include SplitText animations for bold text reveals, ScrollTrigger for timeline control, parallax scrolling, pinned sections, scroll-synced video playback, seamless multi-section timelines, image masking effects, and a fully custom animated carousel.
-
-- **[React](https://react.dev/)** is a declarative JavaScript library for building interactive UIs. It provides the component structure for modular development, allowing smooth integration of GSAP animations, reusable logic for scroll behavior, and support for responsive layout and state-driven UI features like carousels and video sections.
-
-- **[Tailwind CSS](https://tailwindcss.com/)** is a utility-first CSS framework that allows developers to design custom user interfaces by applying low-level utility classes directly in HTML, streamlining the design process.
-
-- **[Vite](https://vitejs.dev/)** is a lightning-fast build tool and development server that powers this project’s workflow. It enables instant hot module replacement, fast startup, and optimized production builds—ideal for an animation-heavy React site with smooth, real-time development feedback and minimal config.
-
-## <a name="features">🔋 Features</a>
-
-👉 **SplitText Animations**: Create impactful text reveals using GSAP’s SplitText for dynamic intros and section highlights.
-
-👉 **ScrollTrigger Effects**: Power scroll-based animations and timeline control with GSAP’s ScrollTrigger.
-
-👉 **Parallax Scrolling**: Add immersive depth with smooth parallax effects that respond to user scroll.
-
-👉 **Pinned Sections**: Lock sections in view while animating content for engaging scroll experiences.
-
-👉 **Scroll-Synced Video Playback**: Sync video progress with scroll position for cinematic storytelling.
-
-👉 **Image Masking Effects**: Use scroll-triggered pins and masks for visually striking image transitions.
-
-👉 **Custom Carousel**: Build a fully customized carousel with multiple navigation options and animated slides.
-
-👉 **Seamless Timeline Animations**: Craft smooth animation timelines that span across multiple sections.
-
-👉 **Responsive Design**: Ensure fluid UI and adaptive GSAP animations across all screen sizes.
-
-And many more, including enhanced security and optimized video performance!
-
-
-## <a name="quick-start">🤸 Quick Start</a>
-
-Follow these steps to set up the project locally on your machine.
-
-**Prerequisites**
-
-Make sure you have the following installed on your machine:
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
-- [npm](https://www.npmjs.com/) (Node Package Manager)
-
-**Cloning the Repository**
-
-```bash
-git clone https://github.com/adrianhajdin/gsap_cocktails.git
-cd gsap_cocktails
+```text
+├── public/
+│   └── images/            # Static image assets (cocktails, arrows, icons)
+├── src/
+│   ├── components/        # Reusable React components (Art, Hero, Carousel)
+│   ├── constants/         # Static data arrays (featureLists, cocktail data)
+│   ├── index.css          # Global styles and Tailwind @apply directives
+│   ├── App.jsx            # Main application layout
+│   └── main.jsx           # React entry point
+├── package.json
+├── tailwind.config.js     # Custom Tailwind configuration (fonts, colors)
+└── README.md
 ```
 
-**Installation**
+---
 
-Install the project dependencies using npm:
+## Getting Started
 
-```bash
+### 1. Clone the repository
+git clone [https://github.com/K01J10W19/CocktailsLandingPage.git]
+cd CocktailsLandingPage
+
+### 2. Install dependencies
 npm install
-```
 
-**Running the Project**
-
-```bash
+### 3. Start development server (Laboratory Mode)
 npm run dev
-```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser to view the project.
+### 4. Build for production (Factory Check)
+npm run build
 
-## <a name="links">🔗 Assets</a>
+---
 
-Assets and snippets used in the project can be found in the **[Video Kit](https://jsm.dev/cocktail-kit)**.
+## Responsive Strategy
 
-<a href="https://jsm.dev/cocktail-kit" target="_blank">
-  <img src="public/readme/videokit.png" alt="Video Kit Banner">
-</a>
+### Achieving a flawless look across devices requires a two-pronged approach in this project:
 
-## <a name="more">🚀 More</a>
+* **CSS-Level (Tailwind)**: Mobile-first utility classes dictate the layout geometry. We use Tailwind's `md:`, `lg:`, and `xl:` prefixes to handle structural shifts, such as moving from vertical stacks on mobile to horizontal flexbox layouts on desktop.
 
-**Advance your skills with Next.js Pro Course**
-
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning adventure. They're packed with
-detailed explanations, cool features, and exercises to boost your skills. Give it a go!
-
-<a href="https://jsm.dev/cocktail-nextjs" target="_blank">
-  <img src="public/readme/jsmpro.png" alt="Project Banner">
-</a>
+* **JS-Level (React-Responsive & GSAP)**: Because physical scroll distance dictates animation timing, CSS alone isn't enough. We utilize the `useMediaQuery` hook to detect the user's device and pass specific string values (`top top` vs `top 20%`) directly into our GSAP ScrollTrigger configuration, ensuring animations never finish too early or start too late on smaller screens.
